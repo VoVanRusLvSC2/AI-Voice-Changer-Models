@@ -1,0 +1,16 @@
+# Model binaries are distributed through GitHub Releases.
+*.pth
+*.index
+*.pt
+*.onnx
+*.zip
+weights/
+downloads/
+.publish/
+__pycache__/
+.venv/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
