@@ -1,54 +1,89 @@
 # AI Voice Changer Models
 
-RVC voice conversion models created and trained by **[VoVanRusLvSC2](https://github.com/VoVanRusLvSC2) in 2023 and 2024**.
+RVC voice conversion models from **[VoVanRusLvSC2](https://github.com/VoVanRusLvSC2)'s work in 2023 and 2024**.
 
-The collection contains four model families and all **55 original `.pth` files**, including intermediate training checkpoints. Total download size: **3.04 GB (2.83 GiB)**.
+The main collection contains **26 model folders, 81 `.pth` weight files, and 40 retrieval `.index` files**. Each folder is available as a ZIP with its original filenames, variants, and subfolders preserved. The complete collection is **5.20 GB compressed** (6.23 GB extracted).
 
-**[Download the models](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024)** · **[Browse every checkpoint](CATALOG.md)**
+**[Download the full collection](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024-full)** · **[Browse all files](CATALOG.md)** · **[Additional training checkpoints](ARCHIVE-CATALOG.md)**
 
-## Models
+## Model downloads
 
-| Model family | Files | Highest numbered checkpoint |
-| --- | ---: | --- |
-| Adjutant Little Story | 13 | [Epoch 390 / step 6630](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024/Adjutant_Little_Story_e390_s6630.pth) |
-| Horner CinemaBrif | 13 | [Epoch 650 / step 22750](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024/Horner_CinemaBrif_e650_s22750.pth) |
-| Protoss Hybrid | 10 | [Epoch 500 / step 7500](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024/ProtossHybrid_e500_s7500.pth) |
-| Queen Tutorial | 19 | [Epoch 900 / step 42300](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024/Queen_Tutorial_e900_s42300.pth) |
+| Model folder | Weights | Indexes | Download |
+| --- | ---: | ---: | --- |
+| Adjutant | 4 | 3 | [ZIP · 526.1 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Adjutant.zip) |
+| Alexa(++) | 5 | 1 | [ZIP · 259.2 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Alexa.zip) |
+| DajSnaradiVagnerap | 1 | 1 | [ZIP · 65.4 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-DajSnaradiVagnerap.zip) |
+| DarkVoice | 5 | 1 | [ZIP · 258.6 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-DarkVoice.zip) |
+| Ghost-Gleb(+) | 1 | 1 | [ZIP · 61.6 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Ghost-Gleb.zip) |
+| Hanson | 3 | 1 | [ZIP · 178.3 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Hanson.zip) |
+| HybridProtoss | 2 | 1 | [ZIP · 119.5 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-HybridProtoss.zip) |
+| Karass-Jura(+) | 8 | 4 | [ZIP · 440.9 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Karass-Jura.zip) |
+| Kerrigan ZKorhal | 1 | 1 | [ZIP · 81.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Kerrigan-ZKorhal.zip) |
+| Marine(+) | 4 | 1 | [ZIP · 208.4 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Marine.zip) |
+| Narud | 3 | 2 | [ZIP · 155.9 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Narud.zip) |
+| Narud Void(+) | 3 | 1 | [ZIP · 162.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Narud-Void.zip) |
+| Nova | 2 | 1 | [ZIP · 110.3 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Nova.zip) |
+| ProtossHybrid | 1 | 1 | [ZIP · 68.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-ProtossHybrid.zip) |
+| Queen | 1 | 1 | [ZIP · 69.0 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Queen.zip) |
+| Reaper-ilja(+) | 2 | 2 | [ZIP · 119.6 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Reaper-ilja.zip) |
+| RimuruTempest(+) | 2 | 2 | [ZIP · 126.4 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-RimuruTempest.zip) |
+| Roma(+) | 7 | 2 | [ZIP · 353.2 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Roma.zip) |
+| SCV | 1 | 1 | [ZIP · 62.2 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-SCV.zip) |
+| Stone - Evgenij(-+) | 2 | 1 | [ZIP · 151.9 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Stone-Evgenij.zip) |
+| taldarimexecutor-Alberts(+) | 3 | 2 | [ZIP · 193.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-taldarimexecutor-Alberts.zip) |
+| Tomoe Mikage | 1 | 1 | [ZIP · 63.0 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Tomoe-Mikage.zip) |
+| Trooper(Vova)(+-) | 5 | 2 | [ZIP · 261.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Trooper-Vova.zip) |
+| Valerian | 5 | 2 | [ZIP · 259.5 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Valerian.zip) |
+| Warfild | 3 | 3 | [ZIP · 293.4 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Warfild.zip) |
+| Zealot | 6 | 1 | [ZIP · 311.7 MiB](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024-full/rvc-Zealot.zip) |
 
-The table links to the highest numbered checkpoint in each family. Epoch count is not a quality ranking; earlier checkpoints are available in the [full catalog](CATALOG.md). The additional [Queen_Tutorial.pth](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/download/models-2023-2024/Queen_Tutorial.pth) also records epoch 900 internally.
+## Additional training checkpoints
 
-All 55 checkpoints identify themselves as **RVC v2**, **40 kHz**, with **pitch guidance enabled**. These details come from the files' embedded metadata.
+The [separate checkpoint release](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024) contains **55 `.pth` files** from Adjutant Little Story, Horner CinemaBrif, Protoss Hybrid, and Queen Tutorial. [Browse its catalog](ARCHIVE-CATALOG.md) to download individual checkpoints.
 
-## Download and use
+The main collection and checkpoint archive overlap: 4 weight files in the main collection are byte-identical to files in the checkpoint archive. Counts above describe the files in each collection, not a count of distinct voices.
 
-1. Open the [release](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024) or [catalog](CATALOG.md) and download the `.pth` file you want.
-2. Import it into an RVC v2 compatible voice changer. In the original RVC WebUI layout, place it in `weights/`, refresh the model list, and select it.
-3. This release contains weights only; retrieval `.index` files are not included. Leave the index path empty and set the index/retrieval rate to `0` when using these files without an index.
+The original main-collection folders `Horner` and `Raynor` contain audio material but no `.pth` or `.index` files. Horner model weights are available in the separate checkpoint release. There is no Raynor model checkpoint in either published collection.
 
-Weights are attached to the GitHub release. Cloning the repository or downloading GitHub's automatic **Source code** ZIP retrieves the documentation and catalog, without the model weights.
+## Use a model
 
-To download all 55 models with GitHub CLI:
+1. Download the ZIP for the model folder you want and extract it.
+2. Select a `.pth` file and import it into a compatible RVC voice changer. In the original RVC WebUI layout, put the weight file in `weights/`, refresh the model list, and select it.
+3. If using retrieval, select the matching `.index` for that model and variant. The original subfolders help distinguish the variants. If you have no matching index, leave the index path empty and set the index/retrieval rate to `0`.
+
+The catalog records the version, sample rate, and pitch-guidance setting found in each checkpoint's metadata. A larger epoch number is not a quality ranking.
+
+To download all model-folder ZIPs using GitHub CLI:
 
 ```shell
-gh release download models-2023-2024 --repo VoVanRusLvSC2/AI-Voice-Changer-Models --pattern "*.pth" --dir weights
+gh release download models-2023-2024-full --repo VoVanRusLvSC2/AI-Voice-Changer-Models --pattern "rvc-*.zip" --dir downloads
 ```
 
-## File integrity
+GitHub's automatic **Source code** ZIP and a Git clone contain the documentation and catalogs. Use the release assets above to download model binaries.
 
-Original filenames and file contents are preserved. [models.json](models.json) lists each file's size, training checkpoint, model metadata, download URL, and SHA-256 hash. [SHA256SUMS.txt](SHA256SUMS.txt) provides the hashes separately.
+## Integrity and contents
 
-For example, calculate a downloaded file's hash in PowerShell and compare it with the corresponding entry in `SHA256SUMS.txt`:
+- [collection.json](collection.json): all 26 ZIP downloads, their 121 model/index files, original relative paths, model metadata, sizes, and SHA-256 hashes.
+- [COLLECTION_SHA256SUMS.txt](COLLECTION_SHA256SUMS.txt): checksums of the downloaded ZIPs.
+- [MODEL_SHA256SUMS.txt](MODEL_SHA256SUMS.txt): checksums of the extracted weights and indexes.
+- [models.json](models.json) and [SHA256SUMS.txt](SHA256SUMS.txt): metadata and checksums for the separate 55-checkpoint archive.
+
+For example, check a downloaded ZIP in PowerShell:
 
 ```powershell
-Get-FileHash -Algorithm SHA256 .\weights\ProtossHybrid_e500_s7500.pth
+Get-FileHash -Algorithm SHA256 .\downloads\rvc-Nova.zip
 ```
+
+This publication includes model weights and retrieval indexes. Training audio, pictures, game assets, and Windows shortcuts are outside these model packages.
 
 ## По-русски
 
-Модели для изменения голоса RVC, которые **VoVanRusLvSC2 создал и обучил в 2023 и 2024 годах**.
+**Коллекция моделей VoVanRusLvSC2, созданных в 2023 и 2024 годах.**
 
-В архиве сохранены все 55 исходных файлов четырёх групп: Adjutant Little Story, Horner CinemaBrif, Protoss Hybrid и Queen Tutorial. Формат всех моделей — RVC v2, 40 кГц, с поддержкой высоты тона.
+Основная коллекция: **26 папок с моделями, 81 файл весов `.pth` и 40 индексов `.index`**. Для каждой папки есть отдельный ZIP; все варианты, исходные имена и подпапки сохранены. Ссылки для скачивания находятся в таблице выше и в [полном каталоге](CATALOG.md).
 
-Скачайте нужный `.pth` из [релиза](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024) или [каталога](CATALOG.md). Для исходного RVC WebUI поместите файл в папку `weights/`, обновите список и выберите модель. Индексы `.index` в эту публикацию не входят: при работе без индекса оставьте его путь пустым и установите степень использования индекса в `0`.
+Также сохранён [отдельный архив из 55 контрольных точек](https://github.com/VoVanRusLvSC2/AI-Voice-Changer-Models/releases/tag/models-2023-2024) для Adjutant Little Story, Horner CinemaBrif, Protoss Hybrid и Queen Tutorial. Количество файлов не равно количеству разных голосов: у одной модели может быть несколько версий обучения, а часть файлов присутствует в обеих коллекциях.
 
-Все промежуточные версии доступны отдельно. Большее число эпох не обязательно означает лучшее качество голоса.
+Распакуйте ZIP, загрузите нужный `.pth` в RVC и при необходимости выберите соответствующий `.index`. Без подходящего индекса оставьте его путь пустым и установите степень использования индекса в `0`.
+
+В исходных папках `Horner` и `Raynor` основной коллекции были только аудиоматериалы, без файлов моделей. Веса Horner есть в отдельном архиве; файла модели Raynor в этих двух коллекциях нет.
